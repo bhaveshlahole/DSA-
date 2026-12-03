@@ -4,7 +4,7 @@ public class TwoDArraySum {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        int arry[][] = new int [3][4];
+        int [][] arry = new int [3][4];
         for(int i=0; i<arry.length; i++)
         {
             for(int j= 0; j< arry[i].length; j++)
