@@ -4,7 +4,8 @@ import java.util.Arrays;
 import java.util.Scanner;
 /*
 * Different ways to create 1 D array and fetching the elements  through
-* 1. Ordinary for loop 2. for each loop 3. toString() method */
+* 1. Ordinary for loop 2. for each loop 3. toString() method
+* */
 
 public class WaysToCreate1DArray {
     public static void main(String[] args) {
