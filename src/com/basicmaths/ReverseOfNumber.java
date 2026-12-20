@@ -19,6 +19,7 @@ static int revNumber(int num)
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the number to reverse it : ");
         int num = sc.nextInt();
+        System.out.println("original number : " + num);
         System.out.println("Reverse Number is : " + revNumber(num));
     }
 }
