@@ -13,7 +13,7 @@ public class ArrayElementModification {
 
         // Creating new Array and calling the static method of another class
         int[] modifyArr = ArrayModification.modifyArray(arr);
-        System.out.println("Modified array Elements are : " + Arrays.toString(modifyArr));
+        System.out.println("Modified array Elements are as : " + Arrays.toString(modifyArr));
 
         // Printing the modified Array
 
