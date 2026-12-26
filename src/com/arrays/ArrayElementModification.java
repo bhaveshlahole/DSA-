@@ -24,8 +24,8 @@ public class ArrayElementModification {
 // Class Containing the static modification method of array
 class ArrayModification {
     public static int[] modifyArray(int[] arr) {
-        arr[0] = 100;
-        arr[1] = 200;
+        arr[0] = 1000;
+        arr[1] = 2000;
         return arr;
     }
 }
